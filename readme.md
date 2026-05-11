@@ -18,18 +18,18 @@ src/
 └── com/
     └── bank/
         └── app/
-            ├── people/
+            ├── •	com.bank.app.people/
             │   ├── Kisi.java              # Temel kişi sınıfı
             │   ├── BankaPersoneli.java    # Kisi'den miras alır
             │   └── Musteri.java           # Kisi'den miras alır
             ├── accounts/
-            │   ├── Hesap.java             # Abstract temel hesap sınıfı
+            │   ├── com.bank.app.Hesap.java             # Abstract temel hesap sınıfı
             │   ├── VadesizHesap.java      # Hesap'tan miras alır
             │   └── YatirimHesabi.java     # Hesap'tan miras alır
-            ├── cards/
+            ├── com.bank.app.cards/
             │   └── KrediKarti.java        # Kredi kartı yönetimi
             ├── service/
-            │   └── BankaService.java      # İş mantığı servisi
+            │   └── com.bank.app.BankaService.java      # İş mantığı servisi
             └── main/
                 └── Main.java              # Giriş noktası & test senaryosu
 ```
